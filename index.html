@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT: Change the browser tab title -->
+  <title>Your Name | Software Engineer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <!-- EDIT: Your brand/name in the top-left -->
+      <a href="#home" class="logo">Dipen Rana<span>.</span></a>
+
+      <nav>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle theme">
+          ☀️
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Toggle navigation menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Hello, I'm</p>
+        <!-- EDIT: Your name, role, and short bio -->
+        <h1>Dipen Rana</h1>
+        <p class="role">Software Engineer &amp; Aspiring Full-Stack Developer</p>
+        <p class="bio">
+          I'm a Computer Science Engineering student passionate about building responsive, user-friendly web applications and solving real-world problems through code. <br>
+          Passionate about problem-solving, clean architecture, and learning modern cloud technologies.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <!-- EDIT: Replace with your real GitHub, LinkedIn, and Email -->
+        <div class="social-links">
+          <a href="https://github.com/DipenRana123" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/dipen-rana/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="ranadipenrana123@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+
+    <p class="section-subtitle">
+      I'm a Computer Science Engineering student passionate
+      about full-stack development and building practical,
+      user-friendly web applications. I enjoy solving
+      problems, exploring new technologies, and turning
+      ideas into meaningful digital experiences.
+      I'm currently looking for software development
+      opportunities, internships, and collaborations
+      where I can learn and contribute.
+    </p>
+
+    <div class="grid-3">
+      <article class="card">
+        <h3>Problem Solver</h3>
+        <p>
+          Building a strong foundation in Data Structures
+          and Algorithms while developing efficient,
+          logical, and maintainable solutions.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Full-Stack Developer</h3>
+        <p>
+          Interested in developing end-to-end web
+          applications using React, JavaScript, Node.js,
+          Express, and databases.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Continuous Learner</h3>
+        <p>
+          Constantly improving my development skills,
+          exploring backend technologies, cloud computing,
+          and building projects to gain practical experience.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Languages</h3>
+            <div class="pill-list">
+              <span class="pill">C++</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">SQL</span>
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Frameworks &amp; Web</h3>
+            <div class="pill-list">
+              <span class="pill">React</span>
+              <span class="pill">Node.js</span>
+              <!-- <span class="pill">Express</span> -->
+              <span class="pill">REST APIs</span>
+              <!-- <span class="pill">Tailwind CSS</span> -->
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Tools &amp; Cloud</h3>
+            <div class="pill-list">
+              <span class="pill">Git &amp; GitHub</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">AWS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <!-- <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+          <button class="filter-btn" data-filter="tools">Tools</button>
+        </div>
+
+        <!-- EDIT: Update these cards or duplicate an <article> block to add more projects 
+        <div class="grid-3" id="projects-grid">
+          <article class="card project-card" data-category="web">
+            <span class="project-tag">Web App</span>
+            <h3>TaskFlow Dashboard</h3>
+            <p>A responsive productivity dashboard with drag-and-drop task boards, filtering, and local persistence.</p>
+            <div class="pill-list">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/your-username/project-1" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="backend">
+            <span class="project-tag">Backend API</span>
+            <h3>URL Shortener Service</h3>
+            <p>High-throughput URL shortener with custom aliases, click analytics, and rate-limiting middleware.</p>
+            <div class="pill-list">
+              <span class="pill">Node.js</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">Docker</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/your-username/project-2" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project-card" data-category="tools">
+            <span class="project-tag">Algorithm Tool</span>
+            <h3>Pathfinding Visualizer</h3>
+            <p>Interactive grid visualizer demonstrating BFS, DFS, and Dijkstra shortest-path algorithms step by step.</p>
+            <div class="pill-list">
+              <span class="pill">JavaScript</span>
+              <span class="pill">Algorithms</span>
+              <span class="pill">Canvas</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/your-username/project-3" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+              <a href="#" target="_blank" rel="noopener noreferrer">Live Demo &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- Education & Journey Section -->
+    <!-- <section id="journey" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Education &amp; Journey</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">2023 – Present</span>
+            <h3>B.E. in Computer Science &amp; Engineering</h3>
+            <p class="timeline-place">Chandigarh University</p>
+            <p>Relevant coursework: Data Structures &amp; Algorithms, Operating Systems, Database Management, Computer Networks.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2025</span>
+            <h3>Open Source &amp; Personal Projects</h3>
+            <p class="timeline-place">GitHub</p>
+            <p>Built and deployed full-stack web apps, practiced daily algorithm problem-solving, and contributed documentation fixes.</p>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+<!-- Projects Section -->
+<section id="projects" class="section">
+  <div class="container">
+
+    <h2 class="section-title">Projects</h2>
+
+    <p class="section-subtitle">
+      A collection of projects I've built while exploring
+      web development and improving my programming skills.
+    </p>
+
+    <!-- Project Filters -->
+    <div class="filter-bar" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all">
+        All Projects
+      </button>
+
+      <button class="filter-btn" data-filter="web">
+        Web Development
+      </button>
+    </div>
+
+    <div class="grid-3" id="projects-grid">
+
+      <!-- Project 1: Personal Expense Tracker -->
+      <article class="card project-card" data-category="web">
+
+        <span class="project-tag">Web Application</span>
+
+        <h3>Personal Expense Tracker</h3>
+
+        <p>
+          A web application built to track and manage
+          personal expenses. It helps users record their
+          transactions, monitor spending, and organize
+          their financial activities through an
+          interactive interface.
+        </p>
+
+        <div class="pill-list">
+          <span class="pill">React.js</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">CSS</span>
+          <span class="pill">HTML</span>
+        </div>
+
+        <div class="project-links">
+          <a href="https://github.com/DipenRana123/personal-expense-tracker"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub &rarr;
+          </a>
+
+          <a href="YOUR_EXPENSE_TRACKER_LIVE_URL"
+             target="_blank"
+             rel="noopener noreferrer">
+            Live Demo &rarr;
+          </a>
+        </div>
+
+      </article>
+
+      <!-- Project 2: Portfolio Website -->
+      <article class="card project-card" data-category="web">
+
+        <span class="project-tag">Personal Website</span>
+
+        <h3>Portfolio Website</h3>
+
+        <p>
+          A personal portfolio website designed to showcase
+          my technical skills, projects, educational
+          background, and development journey through
+          a responsive and user-friendly interface.
+        </p>
+
+        <div class="pill-list">
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">JavaScript</span>
+        </div>
+
+        <div class="project-links">
+          <a href="YOUR_PORTFOLIO_GITHUB_URL"
+             target="_blank"
+             rel="noopener noreferrer">
+            GitHub &rarr;
+          </a>
+
+          <a href="YOUR_PORTFOLIO_LIVE_URL"
+             target="_blank"
+             rel="noopener noreferrer">
+            Live Demo &rarr;
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section id="journey" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Education &amp; Journey</h2>
+
+    <p class="section-subtitle">
+      My academic background and my journey
+      towards becoming a skilled software developer.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <span class="timeline-date">2023 – Present</span>
+        <h3>B.E. in Computer Science &amp; Engineering</h3>
+        <p class="timeline-place">Chandigarh University</p>
+        <p>
+          Pursuing my bachelor's degree with a focus on
+          computer science fundamentals, Data Structures
+          &amp; Algorithms, Database Management Systems,
+          Operating Systems, and Software Engineering.
+        </p>
+      </div>
+
+            <div class="timeline-item">
+        <span class="timeline-date">2025 – Present</span>
+        <h3>Web Development &amp; Personal Projects</h3>
+        <p class="timeline-place">Personal Projects | GitHub</p>
+        <p>
+          Exploring frontend development using HTML, CSS,
+          JavaScript, and React. Built projects including
+          a Personal Expense Tracker and a Portfolio Website.
+          Continuously improving my programming and
+          problem-solving skills through DSA practice.
+        </p>
+      </div>
+
+      <!-- Higher Secondary Education -->
+      <div class="timeline-item">
+        <span class="timeline-date">[2021 – 2022]</span>
+        <h3>Higher Secondary Education (Class 12)</h3>
+        <p class="timeline-place">Army Public School, Shankar Vihar, New Delhi</p>
+        <p>
+          Completed higher secondary education under
+          CBSE with a focus on PCM with Economics.
+        </p>
+      </div>
+
+      <!-- Secondary Education -->
+      <div class="timeline-item">
+        <span class="timeline-date">[2019 – 2020]</span>
+        <h3>Secondary Education (Class 10)</h3>
+        <p class="timeline-place">Army Public School, Shankar Vihar, New Delhi</p>
+        <p>
+          Completed secondary education under
+          CBSE.
+        </p>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <!-- <section id="contact" class="section">
+      <div class="container contact-wrapper">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">
+           Have a question, project idea, or internship opportunity? Send a message below. 
+           I'm currently open to internship opportunities, entry-level software developer roles, and collaborations where I can apply my skills, learn, and grow professionally. Feel free to get in touch!
+        </p>
+
+         Tip: To receive real emails, add action="https://formspree.io/f/YOUR_FORM_ID" method="POST" 
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section> -->
+
+<!-- Contact Section -->
+<section id="contact" class="section">
+  <div class="container contact-wrapper">
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <p class="section-subtitle">
+      I'm currently open to internship opportunities,
+      entry-level software developer roles, and
+      collaborations where I can apply my skills,
+      learn, and grow professionally.
+    </p>
+
+    <form
+      id="contact-form"
+      class="contact-form"
+      action="https://formspree.io/f/xjyrzooe"
+      method="POST"
+      novalidate
+    >
+
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Your full name"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Write your message..."
+          required
+        ></textarea>
+      </div>
+
+      <!-- Optional email subject -->
+      <input
+        type="hidden"
+        name="_subject"
+        value="New Portfolio Contact Message"
+      />
+
+      <!-- Honeypot spam protection -->
+      <input
+        type="text"
+        name="_gotcha"
+        style="display:none"
+      />
+
+      <button type="submit" class="btn btn-primary">
+        Send Message
+      </button>
+
+      <p
+        id="form-status"
+        class="form-status"
+        aria-live="polite"
+      ></p>
+
+    </form>
+
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Dipen Rana. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+</body>
+</html>
